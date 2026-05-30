@@ -12,6 +12,7 @@ export default function Navbar() {
     { href: "/mint", label: "Mint Certificate" },
     { href: "/verify", label: "Verify" },
     { href: "/detect", label: "AI Detection" },
+    { href: "/content", label: "Content" },
   ];
 
   return (
