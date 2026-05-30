@@ -45,5 +45,8 @@ next-env.d.ts
 /cache
 /typechain-types
 
+# uploads
+/public/uploads
+
 # env
 !.env.example
